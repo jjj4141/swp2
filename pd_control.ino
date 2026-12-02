@@ -16,7 +16,7 @@
 
 // Servo adjustment - Set _DUTY_MAX, _NEU, _MIN with your own numbers
 #define _DUTY_MAX 1750 // 2000
-#define _DUTY_NEU 1240 // 1500
+#define _DUTY_NEU 1264 // 1500
 #define _DUTY_MIN 550  // 1000
 
 #define _SERVO_ANGLE_DIFF  122  // Replace with |D - E| degree
@@ -162,7 +162,7 @@ void loop() {
       Serial.print(",duty_target:"); Serial.print(duty_target);
       Serial.print(",duty_current:"); Serial.print(duty_current);
     }
-    Serial.print("MIN:0,MAX:300,TARGET:155,TG_LO:128,TG_HI:182,DIST:"); 
+    Serial.print("MIN:0,MAX:300,TARGET:155,TG_LO:128,TG_HI:182,DIST:");
     Serial.println(dist_ema);
   }
 }
